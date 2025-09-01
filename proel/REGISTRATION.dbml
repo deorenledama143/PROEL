@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="REGISTER_USER" Class="REGISTRATIONDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=REN\SQLEXPRESS;Initial Catalog=REGISTER_USER;Integrated Security=True;Trust Server Certificate=True" SettingsObjectName="proel.Properties.Settings" SettingsPropertyName="REGISTER_USERConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.USER_INFO" Member="USER_INFOs">
+    <Type Name="USER_INFO">
+      <Column Name="USER_ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FIRSTNAME" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="LASTNAME" Type="System.String" DbType="VarChar(150)" CanBeNull="true" />
+      <Column Name="GENDER" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="BIRTHDAY" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="ADDRESS" Type="System.String" DbType="VarChar(300)" CanBeNull="true" />
+      <Column Name="EMAIL" Type="System.String" DbType="VarChar(300)" CanBeNull="true" />
+      <Column Name="CONTACT_NUMBER" Type="System.String" DbType="VarChar(20)" CanBeNull="true" />
+      <Column Name="USERNAME" Type="System.String" DbType="VarChar(300)" CanBeNull="true" />
+      <Column Name="PASSWORD" Type="System.String" DbType="VarChar(300)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Function Name="dbo.SP_REGISTER" Method="SP_REGISTER">
+    <Parameter Name="firstname" Type="System.String" DbType="VarChar(150)" />
+    <Parameter Name="lastname" Type="System.String" DbType="VarChar(150)" />
+    <Parameter Name="gender" Type="System.String" DbType="VarChar(50)" />
+    <Parameter Name="birthday" Type="System.DateTime" DbType="Date" />
+    <Parameter Name="address" Type="System.String" DbType="VarChar(300)" />
+    <Parameter Name="email" Type="System.String" DbType="VarChar(300)" />
+    <Parameter Name="contact" Type="System.String" DbType="VarChar(20)" />
+    <Parameter Name="username" Type="System.String" DbType="VarChar(300)" />
+    <Parameter Name="password" Type="System.String" DbType="VarChar(300)" />
+    <Return Type="System.Int32" />
+  </Function>
+</Database>
